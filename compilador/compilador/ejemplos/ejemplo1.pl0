@@ -1,0 +1,5 @@
+begin
+call nose;
+hola:=35;
+end.
+

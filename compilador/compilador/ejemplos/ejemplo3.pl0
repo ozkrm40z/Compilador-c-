@@ -1,0 +1,21 @@
+const
+	uno=1,
+	dos=2;
+var
+	x,y,z;
+
+procedure inicializar;
+begin
+	x:=0;
+        {hola}
+end;
+
+begin
+	while x<10 do
+            begin
+                if x = 5 then
+                   call inicializar; 
+		x:=x+1;
+            end;
+end.
+
